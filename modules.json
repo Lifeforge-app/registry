@@ -394,5 +394,13 @@
       "0.0.6": "ac704635b0d97a4409ebf515579b170211b25a55",
       "0.0.7": "919fd131c3d82291c43c3b4f9e97e4fce0322af9"
     }
+  },
+  {
+    "id": "lifeforge--wishlist",
+    "repo": "Lifeforge-app/lifeforge-module-wishlist",
+    "latest": "0.0.2",
+    "versions": {
+      "0.0.2": "e1a5317c37212475bd41d8e56b0fd965be641fb2"
+    }
   }
 ]
