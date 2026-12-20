@@ -421,5 +421,13 @@
     "versions": {
       "0.0.2": "e1a5317c37212475bd41d8e56b0fd965be641fb2"
     }
+  },
+  {
+    "id": "melvinchia3636--postcards",
+    "repo": "melvinchia3636/lifeforge-module-postcards",
+    "latest": "0.0.2",
+    "versions": {
+      "0.0.2": "87229ccbc4f9db766bf9091111f17c4cc928d91a"
+    }
   }
 ]
