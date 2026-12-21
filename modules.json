@@ -427,9 +427,10 @@
   {
     "id": "lifeforge--wishlist",
     "repo": "Lifeforge-app/lifeforge-module-wishlist",
-    "latest": "0.0.2",
+    "latest": "0.0.3",
     "versions": {
-      "0.0.2": "e1a5317c37212475bd41d8e56b0fd965be641fb2"
+      "0.0.2": "e1a5317c37212475bd41d8e56b0fd965be641fb2",
+      "0.0.3": "04b47e345b161f82af175bee42bf3fb5382534b1"
     }
   },
   {
