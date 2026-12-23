@@ -434,7 +434,7 @@
   {
     "id": "melvinchia3636--mc-schematic-storage",
     "repo": "melvinchia3636/lifeforge-module-mc-schematic-storage",
-    "latest": "0.0.12",
+    "latest": "0.0.13",
     "versions": {
       "0.0.2": "1f45206a00e91784cb75feac8a81f6d1cfe5a069",
       "0.0.3": "8e8bf8ae3ba783d32394ea666ae0e49ea4c828e0",
@@ -446,7 +446,8 @@
       "0.0.9": "4e079612e7c3c6cd6c335db287709467d4b270ef",
       "0.0.10": "bbaed8a099fc2b1a264bf48d5f96368e93fac3b1",
       "0.0.11": "ed8aa6793d1f191c962d949509a2127b0f9775a7",
-      "0.0.12": "0ee8927e1f225e0f2c83615b25142f4b7e9bd782"
+      "0.0.12": "0ee8927e1f225e0f2c83615b25142f4b7e9bd782",
+      "0.0.13": "31fac4179a6a6a17bbe35722e475532a20ee0e3d"
     }
   },
   {
