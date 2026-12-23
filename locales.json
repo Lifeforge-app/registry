@@ -40,12 +40,13 @@
   {
     "id": "melvinchia3636--lang-ms",
     "repo": "Lifeforge-app/lang-ms",
-    "latest": "0.0.8",
+    "latest": "0.0.9",
     "versions": {
       "0.0.5": "ad65811b5f50b77bea5b9240f04429505e3a5132",
       "0.0.6": "e1a2def966d26023b85fc68d20e6a448faecf985",
       "0.0.7": "c708e23ba024846e42dad86abe76bc9c02a98675",
-      "0.0.8": "80aadaa465e4fd83b5b9951fcbdeda3d6725a3a9"
+      "0.0.8": "80aadaa465e4fd83b5b9951fcbdeda3d6725a3a9",
+      "0.0.9": "44ff7c4d310fa7c761a8e07dd3294ce1ecaaf524"
     }
   },
   {
