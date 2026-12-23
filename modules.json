@@ -168,14 +168,15 @@
   {
     "id": "lifeforge--owntracks",
     "repo": "Lifeforge-app/lifeforge-module-owntracks",
-    "latest": "0.0.6",
+    "latest": "0.0.7",
     "versions": {
       "0.0.1": "fdbe892ce5d969600ae01e4413ef3789e1446762",
       "0.0.2": "9c2746c08166f62587c0a235d1421bf380efcdf4",
       "0.0.3": "52255409bd573cd38ccb126e1fe3c65cae94fb49",
       "0.0.4": "246a76fa0eb84995ed8cb60e7c7089e757c92b9b",
       "0.0.5": "4b7356826fe0389498f15871858ea95e8460f019",
-      "0.0.6": "0607952a3b57b6c03a5586133c2f3db97358a209"
+      "0.0.6": "0607952a3b57b6c03a5586133c2f3db97358a209",
+      "0.0.7": "01c71078f3191a9865bf3ded133345e5127726f2"
     }
   },
   {
