@@ -466,13 +466,14 @@
   {
     "id": "melvinchia3636--postcards",
     "repo": "melvinchia3636/lifeforge-module-postcards",
-    "latest": "0.0.6",
+    "latest": "0.0.7",
     "versions": {
       "0.0.2": "87229ccbc4f9db766bf9091111f17c4cc928d91a",
       "0.0.3": "e06a4c52201ce396da491da93e5a6149bb5f5b9a",
       "0.0.4": "31e3c4cead1f43f895910c626e4ba9e58f8d3383",
       "0.0.5": "7c518845336a03378840cd8f94abfff12741c5e9",
-      "0.0.6": "84ccc7b025759456f27e567d14d5f0f527551e2d"
+      "0.0.6": "84ccc7b025759456f27e567d14d5f0f527551e2d",
+      "0.0.7": "61d1eab580e703f347bb9cc3ef24e5d44bdbf761"
     }
   }
 ]
