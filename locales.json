@@ -51,11 +51,12 @@
   {
     "id": "melvinchia3636--lang-zh-CN",
     "repo": "Lifeforge-app/lang-zh-cn",
-    "latest": "0.0.12",
+    "latest": "0.0.13",
     "versions": {
       "0.0.9": "f6cadbc3591c6c68623ceb682902b836eb1aeff4",
       "0.0.11": "d8eaf0406ac05bb6bc4394dfc995e913933c3356",
-      "0.0.12": "eef4caad9751cf31a1f34d0c8e6983067b221ef0"
+      "0.0.12": "eef4caad9751cf31a1f34d0c8e6983067b221ef0",
+      "0.0.13": "0261d383bf136fbdf572c7f4a9811c0e7915394a"
     }
   },
   {
