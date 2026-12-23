@@ -23,14 +23,15 @@
   {
     "id": "lifeforge--api-endpoint-explorer",
     "repo": "Lifeforge-app/lifeforge-module-api-endpoint-explorer",
-    "latest": "0.0.6",
+    "latest": "0.0.7",
     "versions": {
       "0.0.1": "4afc944c92b2bd70da3a84c3fa267a079315b95f",
       "0.0.2": "39cc526d40c9d616f04650cad58c3bf67b139802",
       "0.0.3": "11af5351ab49008835cc543022c01a8f03be8b84",
       "0.0.4": "1aee10bf669d53b9f6ec7e0f51f73591824c3e68",
       "0.0.5": "c468ef6541692e4c49d7ac357dc1d159fbef1b01",
-      "0.0.6": "1e503d3e82af4674bd28488c6a5212a976621b72"
+      "0.0.6": "1e503d3e82af4674bd28488c6a5212a976621b72",
+      "0.0.7": "cca230513041ac3ecdc0942766e3ec8aebf83435"
     }
   },
   {
