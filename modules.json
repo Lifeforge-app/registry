@@ -53,7 +53,7 @@
   {
     "id": "lifeforge--books-library",
     "repo": "Lifeforge-app/lifeforge-module-books-library",
-    "latest": "0.0.7",
+    "latest": "0.0.8",
     "versions": {
       "0.0.1": "90f3687689a834ff6aeb9fd0fbb9a891a009e673",
       "0.0.2": "489fc680abb10bb99acf06bc090e50fc1e581908",
@@ -61,7 +61,8 @@
       "0.0.4": "cf782fac57cd126e2868cf7b98f559be8e9338ae",
       "0.0.5": "88dc3824b7aa9a5df8d28f0c5b5fdf24154e8974",
       "0.0.6": "2790d7dad1908e3f02146af73512d3a1beddd7bf",
-      "0.0.7": "6f3fd44b0175a7a0be7ee59801c59a752fd2cf4f"
+      "0.0.7": "6f3fd44b0175a7a0be7ee59801c59a752fd2cf4f",
+      "0.0.8": "6dac29d1c1382db74c3f0b15fa05260668caa477"
     }
   },
   {
