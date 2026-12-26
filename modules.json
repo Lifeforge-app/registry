@@ -312,7 +312,7 @@
   {
     "id": "melvinchia3636--truckers-log",
     "repo": "melvinchia3636/lifeforge-module-truckers-log",
-    "latest": "0.0.23",
+    "latest": "0.0.24",
     "versions": {
       "0.0.1": "f9d81dd03bf61cee5068e45ec6d6c2030dfa1f75",
       "0.0.2": "3046988210464715ae1967bf43bca674fa3f7c58",
@@ -335,7 +335,8 @@
       "0.0.20": "e71bc5c05bc154f0a134ea3145502aead4917de1",
       "0.0.21": "49dbdf079044b26bbbbf438a8d673527598a1978",
       "0.0.22": "f24d1ce3c417eafa1ce6d52995ee272192f54fa0",
-      "0.0.23": "d4c4cc1ac6c8d8a88da835c32e09b893b252c580"
+      "0.0.23": "d4c4cc1ac6c8d8a88da835c32e09b893b252c580",
+      "0.0.24": "1fa09c62e6022c923e5dfa10178f7b2b15856f2c"
     }
   },
   {
