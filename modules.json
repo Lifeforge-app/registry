@@ -271,7 +271,7 @@
   {
     "id": "melvinchia3636--invoice-maker",
     "repo": "melvinchia3636/lifeforge-module-invoice-maker",
-    "latest": "0.0.9",
+    "latest": "0.0.10",
     "versions": {
       "0.0.1": "26a0863b596eb3aa90119a519d22bd6999828361",
       "0.0.2": "2c8c76d90c5786605a06d54ed7a52cdf58dcafc6",
@@ -281,7 +281,8 @@
       "0.0.6": "914deaadde1cd423ed85be795aa427feaf20daa1",
       "0.0.7": "8f83ab9e709b6a675c21745fe998714c679f54d4",
       "0.0.8": "eab6c038640ad63cd5244fd9035f7b55bf0ddcf3",
-      "0.0.9": "2081050e3ce904137a412c3ab5d9721f6ac951b0"
+      "0.0.9": "2081050e3ce904137a412c3ab5d9721f6ac951b0",
+      "0.0.10": "0d7f00433414b5b0635c28f7e8692fcf9f8b1002"
     }
   },
   {
