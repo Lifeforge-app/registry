@@ -85,7 +85,7 @@
   {
     "id": "lifeforge--code-time",
     "repo": "Lifeforge-app/lifeforge-module-code-time",
-    "latest": "0.0.9",
+    "latest": "0.0.10",
     "versions": {
       "0.0.1": "e2f727d6af91d2f06bd2521400d8782500bdcd59",
       "0.0.2": "9a0e33195d4bb33ce50e31dd16f90efbbdfdaff0",
@@ -95,7 +95,8 @@
       "0.0.6": "875eb16bf9134aa2c7356b897537032251a2168b",
       "0.0.7": "097cae26e9c7b3e74120382fe552ca1078430948",
       "0.0.8": "03fbb8e6742ef20c2992e337eca62ee7b20cd9ee",
-      "0.0.9": "0dcfda1b97cbaf5434f8910493fbab7f08b81e07"
+      "0.0.9": "0dcfda1b97cbaf5434f8910493fbab7f08b81e07",
+      "0.0.10": "a758e9320a64a872376bec31f4c965206d0667f7"
     }
   },
   {
