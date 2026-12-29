@@ -24,11 +24,12 @@
   {
     "id": "lifeforge--lang-lzh",
     "repo": "Lifeforge-app/lang-lzh",
-    "latest": "0.0.3",
+    "latest": "0.0.4",
     "versions": {
       "0.0.1": "39c574f4862012100dc207520008bcffe8f43aaa",
       "0.0.2": "da5dea9ed91f6982456a7e933e8c4fa0290b59d1",
-      "0.0.3": "b8c9b266820b3826706ff4ebaf534051e62a0c8a"
+      "0.0.3": "b8c9b266820b3826706ff4ebaf534051e62a0c8a",
+      "0.0.4": "aadfaf422eb0ceb628def271d47c8be44287d968"
     }
   },
   {
