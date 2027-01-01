@@ -465,7 +465,7 @@
   {
     "id": "melvinchia3636--home-assistant",
     "repo": "melvinchia3636/lifeforge-module-home-assistant",
-    "latest": "0.0.10",
+    "latest": "0.0.11",
     "versions": {
       "0.0.3": "a0aa4f6a1c3d7ff515c5466d991b1c83f8e81689",
       "0.0.4": "85e3958601cb9187168ea2d1621e82977d3fcb46",
@@ -474,7 +474,8 @@
       "0.0.7": "faae009b21f55da0862f9f76c251843a965784e8",
       "0.0.8": "3dab840b8d9cf133bf48786261256b0739a03bc8",
       "0.0.9": "4ebea36a439a3567a94080668fc0145b26630976",
-      "0.0.10": "746385adcd831549cc9273dffaa8d4ecd7618e58"
+      "0.0.10": "746385adcd831549cc9273dffaa8d4ecd7618e58",
+      "0.0.11": "b61f868f3d8de578b1902c4e1bc98bfea14b54c1"
     }
   },
   {
