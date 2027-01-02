@@ -12,7 +12,7 @@
   {
     "id": "lifeforge--air-quality",
     "repo": "lifeforge-app/lifeforge-module-air-quality",
-    "latest": "0.0.8",
+    "latest": "0.0.9",
     "versions": {
       "0.0.1": "b23286251d080af3d2830dd212af06fffc8fc3fd",
       "0.0.3": "14e4fbc85bc2b9c1c017fa7a9578e96685feaf86",
@@ -20,7 +20,8 @@
       "0.0.5": "e35b24d15ac89674162d1c063e68a753d5c47978",
       "0.0.6": "78188ed100277f82b249cc772b47a3d64d2a0640",
       "0.0.7": "4e4c9c015e22ea9d2b826a573c058b304a9ff1e0",
-      "0.0.8": "0df123106c1dbff82f8a7d9b50cc7b3a6ddcf244"
+      "0.0.8": "0df123106c1dbff82f8a7d9b50cc7b3a6ddcf244",
+      "0.0.9": "eec1808b439e041a1c07f72c3c7ad50e8d6646db"
     }
   },
   {
